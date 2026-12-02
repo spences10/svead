@@ -87,14 +87,14 @@ describe('pint.svelte', () => {
 				'<meta property="og:image" content="https://example.com/og.png">',
 			);
 
-			await image.click({ force: true });
+			await image.click();
 
 			await expect.element(og_image).toBeInTheDocument();
 			await expect
 				.element(page.getByText('18 tags'))
 				.toBeInTheDocument();
 
-			await image.click({ force: true });
+			await image.click();
 
 			await expect.element(og_image).not.toBeInTheDocument();
 			await expect
