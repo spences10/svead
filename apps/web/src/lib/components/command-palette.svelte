@@ -284,8 +284,9 @@
 			/>
 			<kbd
 				class="hidden rounded border border-base-300 px-1.5 py-0.5 font-mono text-xs text-muted sm:block"
-				>esc</kbd
 			>
+				esc
+			</kbd>
 		</div>
 
 		<div
@@ -331,16 +332,17 @@
 							<span class="flex min-w-0 flex-1 flex-col">
 								<span class="truncate font-medium">{item.title}</span>
 								{#if item.detail}
-									<span class="truncate text-sm text-muted"
-										>{item.detail}</span
-									>
+									<span class="truncate text-sm text-muted">
+										{item.detail}
+									</span>
 								{/if}
 							</span>
 							{#if !section.heading}
 								<span
 									class="hidden shrink-0 text-sm text-muted sm:block"
-									>{item.group}</span
 								>
+									{item.group}
+								</span>
 							{/if}
 							<CornerDownLeftIcon
 								class="enter size-4 shrink-0 text-muted"
@@ -356,8 +358,10 @@
 						class="link text-primary"
 						href="{site.repo}/issues"
 						target="_blank"
-						rel="noopener noreferrer">ask on GitHub</a
-					>.
+						rel="noopener noreferrer"
+					>
+						ask on GitHub
+					</a>.
 				</p>
 			{/each}
 		</div>
@@ -366,14 +370,14 @@
 			class="hidden items-center gap-4 border-t border-base-300 px-4 py-2 text-sm text-muted sm:flex"
 			aria-hidden="true"
 		>
-			<span
-				><kbd class="key">↑</kbd> <kbd class="key">↓</kbd> to move</span
-			>
+			<span>
+				<kbd class="key">↑</kbd> <kbd class="key">↓</kbd> to move
+			</span>
 			<span><kbd class="key">↵</kbd> to open</span>
-			<span class="ml-auto"
-				>{results.length}
-				{results.length === 1 ? 'result' : 'results'}</span
-			>
+			<span class="ml-auto">
+				{results.length}
+				{results.length === 1 ? 'result' : 'results'}
+			</span>
 		</div>
 	</div>
 </dialog>

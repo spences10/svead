@@ -34,8 +34,10 @@
 					class="link"
 					href="{site.repo}#contributors-"
 					target="_blank"
-					rel="noopener noreferrer">contributors</a
-				>.
+					rel="noopener noreferrer"
+				>
+					contributors
+				</a>.
 				<span class="block text-sm text-muted">
 					MIT licensed. Copyright © {new Date().getFullYear()}.
 				</span>
@@ -49,8 +51,10 @@
 				class="btn btn-ghost btn-sm"
 				href={site.npm}
 				target="_blank"
-				rel="noopener noreferrer">npm</a
+				rel="noopener noreferrer"
 			>
+				npm
+			</a>
 			<a
 				class="btn btn-square btn-ghost btn-sm"
 				aria-label="Scott on Bluesky"

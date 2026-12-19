@@ -141,19 +141,21 @@
 				<ul aria-label="Tags Head renders for this config">
 					{#each tags as tag (key_of(tag))}
 						<li transition:slide={{ duration: 220 }}>
-							<span class="p">&lt;</span><span class="t"
-								>{tag.tag}</span
-							>{#each tag.attributes as [name, value] (name)}{' '}<span
-									class="a">{name}</span
-								><span class="p">="</span><span class="v"
-									>{value}</span
-								><span class="p">"</span>{/each}<span class="p"
-								>&gt;</span
-							>{#if tag.text !== undefined}<span class="v"
-									>{tag.text}</span
-								><span class="p">&lt;/</span><span class="t"
-									>{tag.tag}</span
-								><span class="p">&gt;</span>{/if}
+							<span class="p">&lt;</span><span class="t">
+								{tag.tag}
+							</span>{#each tag.attributes as [name, value] (name)}{' '}<span
+									class="a"
+								>
+									{name}
+								</span><span class="p">="</span><span class="v">
+									{value}
+								</span><span class="p">"</span>{/each}<span class="p">
+								&gt;
+							</span>{#if tag.text !== undefined}<span class="v">
+									{tag.text}
+								</span><span class="p">&lt;/</span><span class="t">
+									{tag.tag}
+								</span><span class="p">&gt;</span>{/if}
 						</li>
 					{/each}
 				</ul>
