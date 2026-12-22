@@ -1,6 +1,6 @@
 {
 	"extends": "$app/tsconfig",
-	"files": ["../../tools/svelte-imports.d.ts"],
+	"files": ["../../packages/svead/tools/svelte-imports.d.ts"],
 	"compilerOptions": {
 		"rewriteRelativeImportExtensions": true,
 		"allowJs": true,
