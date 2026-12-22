@@ -12,7 +12,7 @@ describe('home page SSR', () => {
 		expect(head).toMatch(/name="description"/);
 		expect(head).toMatch(/property="og:title"/);
 		expect(head).toContain(
-			'property="og:image" content="https://svead.pages.dev/og/home.png"',
+			'property="og:image" content="https://svead.guardian-ice4896.workers.dev/og/home.png"',
 		);
 		expect(head).toMatch(/name="twitter:card"/);
 		expect(head).toMatch(/name="author" content="Scott Spence"/);
@@ -39,10 +39,10 @@ describe('home page SSR', () => {
 		const { head } = render(Page);
 
 		expect(head).toContain(
-			'<link rel="canonical" href="https://svead.pages.dev/"',
+			'<link rel="canonical" href="https://svead.guardian-ice4896.workers.dev/"',
 		);
 		expect(head).toContain(
-			'property="og:url" content="https://svead.pages.dev/"',
+			'property="og:url" content="https://svead.guardian-ice4896.workers.dev/"',
 		);
 	});
 
@@ -50,7 +50,7 @@ describe('home page SSR', () => {
 		const { head } = render(Page);
 
 		expect(head).toContain(
-			'property="twitter:domain" content="svead.pages.dev"',
+			'property="twitter:domain" content="svead.guardian-ice4896.workers.dev"',
 		);
 	});
 

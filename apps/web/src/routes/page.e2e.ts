@@ -1,11 +1,12 @@
 import { expect, test } from '@playwright/test';
 
 // Pages are prerendered, so they carry the production origin
-const page_url = 'https://svead.pages.dev/';
+const page_url = 'https://svead.guardian-ice4896.workers.dev/';
 const description =
 	'Svead is a pair of Svelte components: Head sets the title, canonical, Open Graph and Twitter tags, and SchemaOrg adds JSON-LD structured data.';
 const title = 'Svead: Svelte Head and Schema.org components';
-const share_card = 'https://svead.pages.dev/og/home.png';
+const share_card =
+	'https://svead.guardian-ice4896.workers.dev/og/home.png';
 
 test.describe('home page', () => {
 	test.beforeEach(async ({ page }) => {

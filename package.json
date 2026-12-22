@@ -5,6 +5,7 @@
 	"scripts": {
 		"dev:web": "pnpm run build:packages && pnpm --filter=web dev",
 		"build:web": "pnpm run build:packages && pnpm --filter=web build",
+		"deploy:web": "pnpm run build && pnpm --filter=web exec cf deploy --prebuilt",
 		"preview:web": "pnpm run build:packages && pnpm --filter=web preview",
 		"test:unit:web": "pnpm run build:packages && pnpm --filter=web test:unit",
 		"coverage:web": "pnpm run build:packages && pnpm --filter=web coverage",

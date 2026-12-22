@@ -18,7 +18,9 @@ vi.mock('$app/env/public', () => ({
 
 // The layout reads the current page and closes the palette on navigation
 vi.mock('$app/state', () => ({
-	page: { url: new URL('https://svead.pages.dev') },
+	page: {
+		url: new URL('https://svead.guardian-ice4896.workers.dev'),
+	},
 }));
 vi.mock('$app/navigation', () => ({ afterNavigate: vi.fn() }));
 

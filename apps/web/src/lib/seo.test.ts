@@ -17,11 +17,14 @@ describe('seo_config', () => {
 	});
 
 	it('builds URLs on the production origin', () => {
-		expect(seo_config(home_seo).url).toBe('https://svead.pages.dev/');
+		expect(seo_config(home_seo).url).toBe(
+			'https://svead.guardian-ice4896.workers.dev/',
+		);
 		expect(seo_config(doc_seo(faq))).toMatchObject({
-			url: 'https://svead.pages.dev/faq',
-			website: 'svead.pages.dev',
-			open_graph_image: 'https://svead.pages.dev/og/faq.png',
+			url: 'https://svead.guardian-ice4896.workers.dev/faq',
+			website: 'svead.guardian-ice4896.workers.dev',
+			open_graph_image:
+				'https://svead.guardian-ice4896.workers.dev/og/faq.png',
 		});
 	});
 });
@@ -46,7 +49,9 @@ describe('structured data', () => {
 		>[];
 
 		expect(article.isPartOf['@id']).toBe(website['@id']);
-		expect(article.image).toBe('https://svead.pages.dev/og/faq.png');
+		expect(article.image).toBe(
+			'https://svead.guardian-ice4896.workers.dev/og/faq.png',
+		);
 		expect(
 			trail.itemListElement.map(
 				(crumb: { name: string; item: string }) => [
@@ -55,12 +60,12 @@ describe('structured data', () => {
 				],
 			),
 		).toEqual([
-			['Home', 'https://svead.pages.dev/'],
+			['Home', 'https://svead.guardian-ice4896.workers.dev/'],
 			[
 				'Best practices and help',
-				'https://svead.pages.dev/#tap-help',
+				'https://svead.guardian-ice4896.workers.dev/#tap-help',
 			],
-			['FAQ', 'https://svead.pages.dev/faq'],
+			['FAQ', 'https://svead.guardian-ice4896.workers.dev/faq'],
 		]);
 	});
 });

@@ -11,7 +11,10 @@ test.describe('docs page', () => {
 		await expect(page).toHaveTitle('Components | Svead');
 		await expect(
 			page.locator('link[rel="canonical"]'),
-		).toHaveAttribute('href', 'https://svead.pages.dev/components');
+		).toHaveAttribute(
+			'href',
+			'https://svead.guardian-ice4896.workers.dev/components',
+		);
 
 		const json = await page
 			.locator('script[type="application/ld+json"]')

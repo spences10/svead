@@ -1,7 +1,7 @@
 export const site = {
 	name: 'Svead',
 	package: 'svead',
-	url: 'https://svead.pages.dev',
+	url: 'https://svead.guardian-ice4896.workers.dev',
 	description:
 		'Svead is a pair of Svelte components: Head sets the title, canonical, Open Graph and Twitter tags, and SchemaOrg adds JSON-LD structured data.',
 	repo: 'https://github.com/spences10/svead',

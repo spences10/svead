@@ -25,7 +25,6 @@ catalog:
   vite-plus: 1.11.1
   vitest: 5.1.2
   vitest-browser-svelte: ^3.1.0
-  wrangler: ^4.118.0
 
 allowBuilds:
   '@tailwindcss/oxide': true

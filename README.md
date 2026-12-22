@@ -17,9 +17,9 @@
 Svead is two Svelte components. `Head` sets your title, canonical,
 Open Graph and Twitter tags. `SchemaOrg` adds JSON-LD structured data.
 
-**[Read the docs at svead.pages.dev](https://svead.pages.dev)**
+**[Read the docs at svead.guardian-ice4896.workers.dev](https://svead.guardian-ice4896.workers.dev)**
 
-[![Svead: put a proper Head on every page](https://svead.pages.dev/og/home.png)](https://svead.pages.dev)
+[![Svead: put a proper Head on every page](https://svead.guardian-ice4896.workers.dev/og/home.png)](https://svead.guardian-ice4896.workers.dev)
 
 ## Name
 
@@ -64,8 +64,8 @@ when you want structured data too:
 <p>This is a simple web page example.</p>
 ```
 
-The [home page](https://svead.pages.dev) has a pint you can type a
-config into to see the tags it produces.
+The [home page](https://svead.guardian-ice4896.workers.dev) has a pint
+you can type a config into to see the tags it produces.
 
 ## Head
 
@@ -189,19 +189,20 @@ You can use any valid schema.org type as defined in the
 
 ## Documentation
 
-- [Quick reference](https://svead.pages.dev/quick-reference): install,
-  basic usage and a cheatsheet
-- [Components](https://svead.pages.dev/components): every option for
-  `Head` and `SchemaOrg`
-- [Common schema types](https://svead.pages.dev/schema-types-content)
+- [Quick reference](https://svead.guardian-ice4896.workers.dev/quick-reference):
+  install, basic usage and a cheatsheet
+- [Components](https://svead.guardian-ice4896.workers.dev/components):
+  every option for `Head` and `SchemaOrg`
+- [Common schema types](https://svead.guardian-ice4896.workers.dev/schema-types-content)
   and
-  [more schema types](https://svead.pages.dev/schema-types-specialty)
-- [Real-world patterns](https://svead.pages.dev/real-world-patterns),
-  [type safety with schema-dts](https://svead.pages.dev/schema-dts)
-  and [advanced patterns](https://svead.pages.dev/advanced-patterns)
-- [Best practices](https://svead.pages.dev/best-practices),
-  [FAQ](https://svead.pages.dev/faq) and
-  [troubleshooting](https://svead.pages.dev/troubleshooting)
+  [more schema types](https://svead.guardian-ice4896.workers.dev/schema-types-specialty)
+- [Real-world patterns](https://svead.guardian-ice4896.workers.dev/real-world-patterns),
+  [type safety with schema-dts](https://svead.guardian-ice4896.workers.dev/schema-dts)
+  and
+  [advanced patterns](https://svead.guardian-ice4896.workers.dev/advanced-patterns)
+- [Best practices](https://svead.guardian-ice4896.workers.dev/best-practices),
+  [FAQ](https://svead.guardian-ice4896.workers.dev/faq) and
+  [troubleshooting](https://svead.guardian-ice4896.workers.dev/troubleshooting)
 
 ## Developing locally
 

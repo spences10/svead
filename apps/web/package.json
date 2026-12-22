@@ -46,6 +46,7 @@
 		"@types/node": "^26.0.0",
 		"@vitest/browser-playwright": "catalog:",
 		"@vitest/coverage-v8": "catalog:",
+		"cf": "^1.2.0",
 		"daisyui": "^5.5.20",
 		"fathom-client": "^3.7.2",
 		"github-slugger": "^2.0.0",
@@ -64,7 +65,6 @@
 		"vite": "catalog:",
 		"vite-plus": "catalog:",
 		"vitest": "catalog:",
-		"vitest-browser-svelte": "catalog:",
-		"wrangler": "catalog:"
+		"vitest-browser-svelte": "catalog:"
 	}
 }
