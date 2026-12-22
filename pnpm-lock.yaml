@@ -243,9 +243,6 @@ importers:
       '@types/node':
         specifier: ^26.0.0
         version: 26.6.12
-      svelte:
-        specifier: 'catalog:'
-        version: 5.62.0
       typescript:
         specifier: 'catalog:'
         version: 7.1.2
