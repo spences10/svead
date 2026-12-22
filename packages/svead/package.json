@@ -51,8 +51,8 @@
 		"package:readme": "cp ../../README.md README.md",
 		"prepublishOnly": "pnpm run package",
 		"test": "pnpm run test:ci",
-		"check": "svelte-check --tsconfig ./tsconfig.check.json --tsgo",
-		"check:watch": "svelte-check --tsconfig ./tsconfig.check.json --watch --tsgo",
+		"check": "svelte-check --tsconfig ./tsconfig.json --tsgo",
+		"check:watch": "svelte-check --tsconfig ./tsconfig.json --watch --tsgo",
 		"lint": "pnpm -w lint",
 		"format": "pnpm -w format",
 		"test:unit": "vp test",
@@ -64,7 +64,6 @@
 	},
 	"devDependencies": {
 		"@sveltejs/package": "^3.0.0",
-		"@sveltejs/ts-content-mapper": "^0.2.1",
 		"@sveltejs/vite-plugin-svelte": "catalog:",
 		"@typescript/native": "catalog:",
 		"@vitest/browser-playwright": "catalog:",
