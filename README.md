@@ -206,7 +206,8 @@ You can use any valid schema.org type as defined in the
 ## Developing locally
 
 This is a pnpm workspace: the package is in `packages/svead` and the
-docs site in `apps/web`. It needs Node 24.15 or later.
+docs site in `apps/web`. Building the package requires Node 24.22+
+within the 24.x line, or Node 26.9 or later.
 
 ```bash
 pnpm install

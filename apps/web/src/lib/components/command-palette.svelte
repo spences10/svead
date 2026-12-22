@@ -310,13 +310,12 @@
 						</div>
 					{/if}
 					{#each section.items as item (item.id)}
-						{@const selected = item === active_item}
 						<svelte:element
 							this={item.href ? 'a' : 'button'}
 							id={option_id(item)}
 							role="option"
 							tabindex="-1"
-							aria-selected={selected}
+							aria-selected={item === active_item}
 							href={item.href}
 							type={item.href ? undefined : 'button'}
 							target={item.external ? '_blank' : undefined}

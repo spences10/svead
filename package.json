@@ -15,8 +15,8 @@
 		"test:ci": "pnpm -r run test:ci",
 		"build:packages": "pnpm -r --filter=\"./packages/*\" run build",
 		"format": "vp check --fix",
-		"lint": "vp check",
-		"check": "vp check && pnpm -r run check",
+		"lint": "vp check --deny-warnings",
+		"check": "vp check --deny-warnings && pnpm -r run check",
 		"changeset": "changeset",
 		"version": "changeset version",
 		"release": "pnpm run build:packages && changeset publish",
@@ -30,7 +30,7 @@
 		"vite-plus": "catalog:"
 	},
 	"engines": {
-		"node": ">=24.15.0"
+		"node": "^24.22.0 || >=26.9.0"
 	},
 	"packageManager": "pnpm@12.30.1"
 }
