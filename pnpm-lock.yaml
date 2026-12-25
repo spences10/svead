@@ -188,7 +188,7 @@ catalogs:
       version: 1.66.1
     '@sveltejs/adapter-cloudflare':
       specifier: ^10.0.0
-      version: 10.0.1
+      version: 10.1.0
     '@sveltejs/kit':
       specifier: ^3.5.3
       version: 3.5.3
@@ -284,7 +284,7 @@ importers:
         version: 2.6.2
       '@sveltejs/adapter-cloudflare':
         specifier: 'catalog:'
-        version: 10.0.1(@sveltejs/kit@3.5.3(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(publint@0.3.25)(typescript@7.1.2)(yaml@2.9.1))(svelte@5.62.0))(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(publint@0.3.25)(typescript@7.1.2)(yaml@2.9.1))(svelte@5.62.0)(typescript@7.1.2))(@types/node@26.6.12)(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(publint@0.3.25)(typescript@7.1.2)(yaml@2.9.1))(vitest@5.1.2)(workerd@1.20261208.1)
+        version: 10.1.0(@sveltejs/kit@3.5.3(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(publint@0.3.25)(typescript@7.1.2)(yaml@2.9.1))(svelte@5.62.0))(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(publint@0.3.25)(typescript@7.1.2)(yaml@2.9.1))(svelte@5.62.0)(typescript@7.1.2))(@types/node@26.6.12)(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(publint@0.3.25)(typescript@7.1.2)(yaml@2.9.1))(vitest@5.1.2)(workerd@1.20261216.1)
       '@sveltejs/kit':
         specifier: 'catalog:'
         version: 3.5.3(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(publint@0.3.25)(typescript@7.1.2)(yaml@2.9.1))(svelte@5.62.0))(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(publint@0.3.25)(typescript@7.1.2)(yaml@2.9.1))(svelte@5.62.0)(typescript@7.1.2)
@@ -1393,8 +1393,8 @@ packages:
     peerDependencies:
       acorn: ^8.9.0
 
-  '@sveltejs/adapter-cloudflare@10.0.1':
-    resolution: {integrity: sha512-XMJWv6wUSftELki+d3VhulpzvHxUjQGiAl7v6k87YQR1QnuZkIFzFbMObtlFEIt4uYPgY9ZD5oTfT0c3QY/6eQ==}
+  '@sveltejs/adapter-cloudflare@10.1.0':
+    resolution: {integrity: sha512-qm/O6QcdGylEIsLZ/+knQRyJJxakcTkTvOvmb1zwV5j+exc9IFaF4m3CZypSFfdNyA1TR9hJ3wdSmHEVUf/A3A==}
     peerDependencies:
       '@sveltejs/kit': ^3.4.0
 
@@ -3096,24 +3096,18 @@ snapshots:
       - kerberos
       - utf-8-validate
 
-  '@cloudflare/unenv-preset@2.16.2(unenv@2.0.0-rc.24)(workerd@1.20261208.1)':
-    dependencies:
-      unenv: 2.0.0-rc.24
-    optionalDependencies:
-      workerd: 1.20261208.1
-
   '@cloudflare/unenv-preset@2.16.2(unenv@2.0.0-rc.24)(workerd@1.20261216.1)':
     dependencies:
       unenv: 2.0.0-rc.24
     optionalDependencies:
       workerd: 1.20261216.1
 
-  '@cloudflare/vite-plugin@2.0.3(@types/node@26.6.12)(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(publint@0.3.25)(typescript@7.1.2)(yaml@2.9.1))(workerd@1.20261208.1)':
+  '@cloudflare/vite-plugin@2.0.3(@types/node@26.6.12)(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(publint@0.3.25)(typescript@7.1.2)(yaml@2.9.1))(workerd@1.20261216.1)':
     dependencies:
       '@cloudflare/build-output-utils': 1.0.2
       '@cloudflare/config': 1.1.1
       '@cloudflare/runtime-types': 1.0.3(@types/node@26.6.12)
-      '@cloudflare/unenv-preset': 2.16.2(unenv@2.0.0-rc.24)(workerd@1.20261208.1)
+      '@cloudflare/unenv-preset': 2.16.2(unenv@2.0.0-rc.24)(workerd@1.20261216.1)
       miniflare: 5.20261208.1(@types/node@26.6.12)
       unenv: 2.0.0-rc.24
       vite: '@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(publint@0.3.25)(typescript@7.1.2)(yaml@2.9.1)'
@@ -3623,11 +3617,11 @@ snapshots:
     dependencies:
       acorn: 8.19.0
 
-  '@sveltejs/adapter-cloudflare@10.0.1(@sveltejs/kit@3.5.3(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(publint@0.3.25)(typescript@7.1.2)(yaml@2.9.1))(svelte@5.62.0))(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(publint@0.3.25)(typescript@7.1.2)(yaml@2.9.1))(svelte@5.62.0)(typescript@7.1.2))(@types/node@26.6.12)(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(publint@0.3.25)(typescript@7.1.2)(yaml@2.9.1))(vitest@5.1.2)(workerd@1.20261208.1)':
+  '@sveltejs/adapter-cloudflare@10.1.0(@sveltejs/kit@3.5.3(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(publint@0.3.25)(typescript@7.1.2)(yaml@2.9.1))(svelte@5.62.0))(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(publint@0.3.25)(typescript@7.1.2)(yaml@2.9.1))(svelte@5.62.0)(typescript@7.1.2))(@types/node@26.6.12)(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(publint@0.3.25)(typescript@7.1.2)(yaml@2.9.1))(vitest@5.1.2)(workerd@1.20261216.1)':
     dependencies:
       '@cloudflare/build-output-utils': 1.0.2
       '@cloudflare/config': 1.1.1
-      '@cloudflare/vite-plugin': 2.0.3(@types/node@26.6.12)(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(publint@0.3.25)(typescript@7.1.2)(yaml@2.9.1))(workerd@1.20261208.1)
+      '@cloudflare/vite-plugin': 2.0.3(@types/node@26.6.12)(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(publint@0.3.25)(typescript@7.1.2)(yaml@2.9.1))(workerd@1.20261216.1)
       '@rolldown/pluginutils': 1.0.1
       '@sveltejs/kit': 3.5.3(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(publint@0.3.25)(typescript@7.1.2)(yaml@2.9.1))(svelte@5.62.0))(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(publint@0.3.25)(typescript@7.1.2)(yaml@2.9.1))(svelte@5.62.0)(typescript@7.1.2)
       magic-string: 1.4.5
